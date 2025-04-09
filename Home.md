@@ -15,7 +15,7 @@ Welcome to the AIPatrolSystem wiki!
 
 1. Drag BP_PathActor into the scene
 2. Adding data to PathList, and click button "Generate Path Markers"
-3. Double-click a path sphere and drag to change the pathlist data
+3. Double-click a path sphere and drag to change the pathlist data,pathlist is relative location, Dragging BP_PathActor can change the overall coordinates of the pathlist
 4. set BP_PathActor property "pathid"
 5. Find BP_Spider1 -> DataComponent, Set the pathId or Path Point Actor to the BP_PathActor in the scene
 
