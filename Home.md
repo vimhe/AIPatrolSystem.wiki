@@ -27,7 +27,12 @@ Welcome to the AIPatrolSystem wiki!
 
 ![image](https://github.com/user-attachments/assets/1509fb14-ab96-4b06-9ec6-d693d261a5ad)
 
- 
+ # Blueprint Description
+
+* Assets: Character/Enemy Skelemesh,Animation,Material
+* Blueprints: PlayerCharacter,EnemyCharacter, GameMode , PathPoint, BehaviorTree
+* Input : Input Actions
+* Map: Test Map
 
 
 [Youtube](https://youtu.be/mMgomqYfEWo)
