@@ -2,7 +2,7 @@ Welcome to the AIPatrolSystem wiki!
 
 # How to  run example project .
 
- 1.  Buy plugins "AI Patrol System", and download it  , Add to My Library on Fab
+ 1.  Buy plugins "Spline Patrol System", and download it  , Add to My Library on Fab
  2. Open Epic Game Launcher, Find Library, Refresh Fab Library, Find "AIPatrolSystem" Install to Engine
  3. Open Unreal Project, Open Editor -> Plugins, Find "AIPatrolSystem" and Enable it.
  4.  Open example map, and run
